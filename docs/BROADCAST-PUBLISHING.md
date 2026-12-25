@@ -1,0 +1,2 @@
+# Broadcast publishing
+Create dated episode directory with index.html, episode.json and original thumbnail.svg. Preserve canonical issue IDs and parent relationship. Use responsive privacy-enhanced YouTube embed and direct fallback. Include AI disclosure, attributed sources, provisional forecasts and counter-signals. Update broadcast archive and homepage additively. Verify branch diff, links, mobile layout and playback. Obtain Founder editorial and production authorization before merge or deployment. No paid dependencies.
